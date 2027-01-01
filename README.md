@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4C00B0,100:00D4FF&height=220&section=header&text=ANKIT%20SINGH&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=58&descSize=17" width="100%"/>
+<!-- HEADER -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4C00B0,100:00D4FF&height=230&section=header&text=ANKIT%20SINGH&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=58&descSize=17" width="100%"/>
+
+<!-- TYPING ANIMATION -->
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile+%F0%9F%91%8B;Java+%7C+Python+%7C+React+Developer;Exploring+Generative+AI+%26+Cloud;Turning+Ideas+Into+Reality+%F0%9F%9A%80"/>
 
@@ -9,6 +13,7 @@
 <a href="https://github.com/devankit624">
 <img src="https://img.shields.io/badge/GitHub-Devankit624-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/devankit624/">
 <img src="https://img.shields.io/badge/LinkedIn-Ankit%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -17,14 +22,16 @@
 
 </div>
 
-💫 About Me
+<!-- ABOUT ME -->
+
+<h2 align="center">💫 ABOUT ME</h2>
 
 <img align="right" width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 👋 Hi! I'm Ankit Singh.
 
 👨‍💻 Passionate about Java and software development.
-🌐 Exploring Full Stack Development.
+☕ Exploring Full Stack Development.
 🤖 Interested in Generative AI and LLMs.
 ☁️ Exploring AWS and Cloud Technologies.
 🧠 Practicing Data Structures & Algorithms.
@@ -32,26 +39,29 @@
 
 <br clear="right"/>
 
-⚡ Technologies & Tools
-💻 Programming Languages
+<!-- TECHNOLOGIES -->
+
+<h2 align="center">⚡ TECHNOLOGIES & TOOLS</h2>
+
+<h3 align="center">💻 Programming Languages</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark"/>
 </p>
 
-🎨 Frontend Development
+<h3 align="center">🎨 Frontend Development</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,figma&theme=dark"/>
 </p>
 
-⚙️ Backend Development
+<h3 align="center">⚙️ Backend Development</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark"/>
 </p>
 
-🗄️ Database & Messaging
+<h3 align="center">🗄️ Database & Messaging</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark"/>
@@ -62,13 +72,13 @@
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 </p>
 
-☁️ Cloud & DevOps
+<h3 align="center">☁️ Cloud & DevOps</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux&theme=dark"/>
 </p>
 
-🤖 AI & Automation
+<h3 align="center">🤖 AI & Automation</h3>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=for-the-badge&logo=openai&logoColor=white"/>
@@ -76,7 +86,9 @@
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
 </p>
 
-🚀 Featured Projects
+<!-- PROJECTS -->
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <table>
 <tr>
@@ -88,7 +100,7 @@
 
 Java fundamentals, DSA and problem-solving.
 
-🔗 View Project
+<a href="https://github.com/devankit624/DSA-IN-JAVA">🔗 VIEW PROJECT</a>
 
 </td>
 <td width="50%" align="center">
@@ -99,10 +111,11 @@ Java fundamentals, DSA and problem-solving.
 
 Modern responsive UI recreation.
 
-🔗 View Project
+<a href="https://github.com/devankit624/Razorpay-Clone">🔗 VIEW PROJECT</a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center">
 
@@ -112,7 +125,7 @@ Modern responsive UI recreation.
 
 Weather application using web technologies.
 
-🔗 View Project
+<a href="https://github.com/devankit624/WeatherApp">🔗 VIEW PROJECT</a>
 
 </td>
 <td width="50%" align="center">
@@ -123,48 +136,49 @@ Weather application using web technologies.
 
 React-based job search project.
 
-🔗 View Project
+<a href="https://github.com/devankit624/ReactProject-Job-Search">🔗 VIEW PROJECT</a>
 
 </td>
 </tr>
 </table>
 
-📊 GitHub Analytics
+<!-- GITHUB ANALYTICS -->
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-Explore My GitHub Profile
+🔥 Total Contributions | Current Streak | Longest Streak
 
 <a href="https://github.com/devankit624">
-<img src="https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img width="90%" src="https://streak-stats.demolab.com/?user=devankit624&theme=dark&hide_border=true&background=0D1117&ring=00E5FF&fire=FF4ECD&currStreakLabel=00E5FF&sideLabels=FFFFFF&currStreakNum=00E5FF&sideNums=7C3AED&dates=FFFFFF" alt="GitHub Total Contributions, Current Streak and Longest Streak"/>
 </a>
 
+<br/><br/>
+
+📈 Contribution Activity Graph
+
+<a href="https://github.com/devankit624">
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=devankit624&bg_color=0D1117&color=00E5FF&line=7C3AED&point=FF4ECD&area=true&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+</a>
+
+<br/>
+
+💻 Explore My GitHub
+
 <a href="https://github.com/devankit624?tab=repositories">
-<img src="https://img.shields.io/badge/View%20All%20Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Repositories-Explore-7C3AED?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://github.com/devankit624?tab=stars">
-<img src="https://img.shields.io/badge/My%20Stars-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/Starred%20Projects-Explore-00D4FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
-GitHub's native profile page provides live contributions, repository information, activity and language insights without relying on third-party user-statistics APIs.
-🏆 GitHub Contributions
+<!-- CURRENTLY LEARNING -->
 
-<div align="center">
-
-<a href="https://github.com/devankit624">
-<img src="https://img.shields.io/badge/GitHub%20Profile-Visit%20Now-00D4FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://github.com/devankit624?tab=overview">
-<img src="https://img.shields.io/badge/Contribution%20Activity-View-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
-🌱 Currently Exploring
+<h2 align="center">🌱 CURRENTLY EXPLORING</h2>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square&logo=openai&logoColor=white"/>
@@ -176,7 +190,9 @@ GitHub's native profile page provides live contributions, repository information
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 </p>
 
-🤝 Connect With Me
+<!-- CONNECT -->
+
+<h2 align="center">🤝 CONNECT WITH ME</h2>
 
 <div align="center">
 
@@ -193,6 +209,8 @@ GitHub's native profile page provides live contributions, repository information
 💬 Let's connect, collaborate and build something amazing!
 
 ⭐ Thanks for visiting my profile!
+
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4C00B0,100:00D4FF&height=130&section=footer" width="100%"/>
 
