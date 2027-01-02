@@ -1,0 +1,61 @@
+
+name: Daily GitHub Profile Statistics
+
+on:
+  schedule:
+    # Every day at 00:15 UTC (05:45 AM IST)
+    - cron: "15 0 * * *"
+
+  workflow_dispatch:
+
+  push:
+    paths:
+      - ".github/workflows/update-github-stats.yml"
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  update-statistics:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Checkout your profile repository
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      # Step 2: Generate GitHub streak statistics
+      - name: Generate Streak Statistics
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: >-
+            user=devankit624&theme=dark&hide_border=true&background=0D1117&ring=00E5FF&fire=FF4ECD&currStreakLabel=00E5FF&sideLabels=FFFFFF&currStreakNum=00E5FF&sideNums=7C3AED&dates=FFFFFF
+          path: profile/streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # Step 3: Save updated streak SVG
+      - name: Commit Streak Statistics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add profile/streak.svg
+
+          git diff --cached --quiet || (
+            git commit -m "Update daily GitHub streak statistics"
+            git push
+          )
+
+      # Step 4: Generate daily contribution chart
+      - name: Generate Contribution Charts
+        uses: pipipi-dev/gcchart@v1
+        with:
+          github_user_name: devankit624
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          target_branch: output
+          commit_message: "Update daily contribution charts"
+          outputs: |
+            contributions.svg?theme=dark
+            contributions-90d.svg?period=90&granularity=day&theme=dark
