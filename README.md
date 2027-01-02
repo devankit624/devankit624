@@ -19,7 +19,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-Ankit%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<!-- LIVE PROFILE VISITOR COUNTER -->
+<!-- LIVE PROFILE VIEW COUNTER -->
 
 <img src="https://komarev.com/ghpvc/?username=devankit624&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
 
@@ -100,6 +100,7 @@
 
 <table>
 <tr>
+
 <td width="50%" align="center">
 
 ### ☕ DSA IN JAVA
@@ -123,9 +124,11 @@ Modern responsive UI recreation.
 <a href="https://github.com/devankit624/Razorpay-Clone">🔗 VIEW PROJECT</a>
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" align="center">
 
 ### 🌦️ WEATHER APP
@@ -149,6 +152,7 @@ React-based job search project.
 <a href="https://github.com/devankit624/ReactProject-Job-Search">🔗 VIEW PROJECT</a>
 
 </td>
+
 </tr>
 </table>
 
@@ -160,33 +164,68 @@ React-based job search project.
 
 ### 🔥 CONTRIBUTION & STREAK STATISTICS
 
-<!-- AUTOMATICALLY GENERATED STREAK SVG -->
+<!-- DAILY GENERATED STREAK SVG -->
 
-<img width="90%" src="./profile/streak.svg" alt="GitHub Contribution Streak"/>
+<a href="https://github.com/devankit624">
+<img
+width="90%"
+src="./profile/streak.svg"
+alt="GitHub Contribution Streak"
+title="GitHub streak statistics: Current streak, longest streak and total contributions"
+/>
+</a>
 
 <br/><br/>
 
-### 📅 DAILY CONTRIBUTION ACTIVITY
+### 📅 DAILY CONTRIBUTION CALENDAR
 
-<!-- AUTOMATICALLY GENERATED CONTRIBUTION CHART -->
+<!-- DAILY GENERATED CONTRIBUTION SVG -->
 
-<img width="95%" src="https://raw.githubusercontent.com/devankit624/devankit624/output/contributions.svg" alt="Daily GitHub Contribution Chart"/>
+<a href="https://github.com/devankit624">
+<img
+width="95%"
+src="https://raw.githubusercontent.com/devankit624/devankit624/output/contributions.svg"
+alt="GitHub Daily Contribution Calendar"
+title="Daily GitHub contribution activity throughout the year"
+/>
+</a>
 
 <br/><br/>
 
 ### 📈 LAST 90 DAYS CONTRIBUTION GRAPH
 
-<img width="95%" src="https://raw.githubusercontent.com/devankit624/devankit624/output/contributions-90d.svg" alt="Last 90 Days Contribution Graph"/>
+<!-- DAILY GENERATED ACTIVITY GRAPH -->
+
+<a href="https://github.com/devankit624">
+<img
+width="95%"
+src="https://raw.githubusercontent.com/devankit624/devankit624/output/contributions-90d.svg"
+alt="GitHub Activity Graph - Last 90 Days"
+title="Contribution activity over the last 90 days"
+/>
+</a>
 
 <br/><br/>
 
 ### 📆 INTERACTIVE GITHUB CONTRIBUTION CALENDAR
 
 <a href="https://github.com/devankit624">
-<img src="https://img.shields.io/badge/OPEN%20MY%20CONTRIBUTION%20CALENDAR-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img
+src="https://img.shields.io/badge/OPEN%20INTERACTIVE%20GITHUB%20CALENDAR-00D4FF?style=for-the-badge&logo=github&logoColor=black"
+alt="Open GitHub Contribution Calendar"
+title="Open your GitHub profile to explore daily contributions"
+/>
 </a>
 
-Visit my GitHub profile and hover over the contribution squares to see daily activity.
+<p align="center">
+Hover over contribution squares on your GitHub profile to discover:
+</p>
+
+📅 Exact contribution date.
+
+💻 Number of contributions on that day.
+
+🎨 Contribution intensity.
 
 <br/><br/>
 
@@ -207,13 +246,21 @@ Visit my GitHub profile and hover over the contribution squares to see daily act
 ## 🌱 CURRENTLY EXPLORING
 
 <p align="center">
+
 <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square&logo=openai&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+
 </p>
 
 ---
