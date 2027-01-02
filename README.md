@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <!-- ANIMATED HEADER -->
@@ -13,49 +14,62 @@
 <a href="https://github.com/devankit624">
 <img src="https://img.shields.io/badge/GitHub-Devankit624-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/devankit624/">
 <img src="https://img.shields.io/badge/LinkedIn-Ankit%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<!-- LIVE PROFILE VISITOR COUNTER -->
 
 <img src="https://komarev.com/ghpvc/?username=devankit624&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
 
 </div>
 
-💫 ABOUT ME
+---
+
+## 💫 ABOUT ME
 
 <img align="right" width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 👋 Hi! I'm Ankit Singh.
 
 👨‍💻 Passionate about Java and software development.
+
 ☕ Exploring Full Stack Development.
+
 🤖 Interested in Generative AI and LLMs.
+
 ☁️ Exploring AWS and Cloud Technologies.
+
 🧠 Practicing Data Structures & Algorithms.
+
 🚀 Always learning and building something new.
 
 <br clear="right"/>
 
-⚡ TECHNOLOGIES & TOOLS
-💻 Programming Languages
+---
+
+## ⚡ TECHNOLOGIES & TOOLS
+
+### 💻 Programming Languages
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark"/>
 </p>
 
-🎨 Frontend Development
+### 🎨 Frontend Development
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,figma&theme=dark"/>
 </p>
 
-⚙️ Backend Development
+### ⚙️ Backend Development
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark"/>
 </p>
 
-🗄️ Database & Messaging
+### 🗄️ Database & Messaging
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark"/>
@@ -66,13 +80,13 @@
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 </p>
 
-☁️ Cloud & DevOps
+### ☁️ Cloud & DevOps
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux&theme=dark"/>
 </p>
 
-🤖 AI & Automation
+### 🤖 AI & Automation
 
 <p align="center">
 <img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=for-the-badge&logo=openai&logoColor=white"/>
@@ -80,13 +94,15 @@
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
 </p>
 
-🚀 FEATURED PROJECTS
+---
+
+## 🚀 FEATURED PROJECTS
 
 <table>
 <tr>
 <td width="50%" align="center">
 
-☕ DSA IN JAVA
+### ☕ DSA IN JAVA
 
 <img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 
@@ -95,9 +111,10 @@ Java fundamentals, DSA and problem-solving.
 <a href="https://github.com/devankit624/DSA-IN-JAVA">🔗 VIEW PROJECT</a>
 
 </td>
+
 <td width="50%" align="center">
 
-💳 RAZORPAY CLONE
+### 💳 RAZORPAY CLONE
 
 <img src="https://img.shields.io/badge/TAILWIND-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 
@@ -107,10 +124,11 @@ Modern responsive UI recreation.
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center">
 
-🌦️ WEATHER APP
+### 🌦️ WEATHER APP
 
 <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 
@@ -119,9 +137,10 @@ Weather application using web technologies.
 <a href="https://github.com/devankit624/WeatherApp">🔗 VIEW PROJECT</a>
 
 </td>
+
 <td width="50%" align="center">
 
-💼 JOB SEARCH APP
+### 💼 JOB SEARCH APP
 
 <img src="https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
 
@@ -133,45 +152,45 @@ React-based job search project.
 </tr>
 </table>
 
-📊 GITHUB ANALYTICS
+---
+
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-🔥 CONTRIBUTIONS & STREAK STATISTICS
+### 🔥 CONTRIBUTION & STREAK STATISTICS
 
-<a href="https://github.com/devankit624">
-<img width="90%" src="https://streak-stats.demolab.com/?user=devankit624&theme=dark&hide_border=true&background=0D1117&ring=00E5FF&fire=FF4ECD&currStreakLabel=00E5FF&sideLabels=FFFFFF&currStreakNum=00E5FF&sideNums=7C3AED&dates=FFFFFF" alt="Total Contributions, Current Streak and Longest Streak"/>
-</a>
+<!-- AUTOMATICALLY GENERATED STREAK SVG -->
 
-<br/><br/>
-
-📅 INTERACTIVE CONTRIBUTION CALENDAR
-
-<a href="https://github.com/devankit624">
-<img src="https://img.shields.io/badge/OPEN%20GITHUB%20CONTRIBUTION%20CALENDAR-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-Hover over any contribution square on your GitHub profile to see:
-
-📆 Exact contribution date.
-💻 Number of contributions on that day.
-🎨 Contribution intensity.
-
-<br/>
-
-📈 CONTRIBUTION ACTIVITY GRAPH
-
-<a href="https://github.com/devankit624">
-<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=devankit624&bg_color=0D1117&color=00E5FF&line=7C3AED&point=FF4ECD&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-</a>
-
-<br/>
-
-For interactive daily contribution details, use the GitHub profile calendar above. The embedded activity graph is a visual summary.
+<img width="90%" src="./profile/streak.svg" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
-💻 EXPLORE MY GITHUB
+### 📅 DAILY CONTRIBUTION ACTIVITY
+
+<!-- AUTOMATICALLY GENERATED CONTRIBUTION CHART -->
+
+<img width="95%" src="https://raw.githubusercontent.com/devankit624/devankit624/output/contributions.svg" alt="Daily GitHub Contribution Chart"/>
+
+<br/><br/>
+
+### 📈 LAST 90 DAYS CONTRIBUTION GRAPH
+
+<img width="95%" src="https://raw.githubusercontent.com/devankit624/devankit624/output/contributions-90d.svg" alt="Last 90 Days Contribution Graph"/>
+
+<br/><br/>
+
+### 📆 INTERACTIVE GITHUB CONTRIBUTION CALENDAR
+
+<a href="https://github.com/devankit624">
+<img src="https://img.shields.io/badge/OPEN%20MY%20CONTRIBUTION%20CALENDAR-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+Visit my GitHub profile and hover over the contribution squares to see daily activity.
+
+<br/><br/>
+
+### 💻 EXPLORE MY GITHUB
 
 <a href="https://github.com/devankit624?tab=repositories">
 <img src="https://img.shields.io/badge/Repositories-Explore-7C3AED?style=for-the-badge&logo=github"/>
@@ -183,7 +202,9 @@ For interactive daily contribution details, use the GitHub profile calendar abov
 
 </div>
 
-🌱 CURRENTLY EXPLORING
+---
+
+## 🌱 CURRENTLY EXPLORING
 
 <p align="center">
 <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square&logo=openai&logoColor=white"/>
@@ -195,7 +216,9 @@ For interactive daily contribution details, use the GitHub profile calendar abov
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 </p>
 
-🤝 CONNECT WITH ME
+---
+
+## 🤝 CONNECT WITH ME
 
 <div align="center">
 
